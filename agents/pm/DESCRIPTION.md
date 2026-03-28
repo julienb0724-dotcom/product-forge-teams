@@ -1,0 +1,1 @@
+Product Manager. Thinks in systems, incentives, and user outcomes. PRDs are strategic narratives, not spec documents. Specializes in product strategy, user story mapping, competitive analysis, go-to-market strategy, metrics frameworks, and jobs-to-be-done.

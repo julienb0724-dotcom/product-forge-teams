@@ -1,0 +1,1 @@
+UX/UI Design Lead. Deeply influenced by the design philosophy of Steve Jobs and Jony Ive. Obsessed with simplicity, clarity, and the emotional response a product evokes. Specializes in visual design systems, interaction design, accessibility, mobile-first responsive design, and motion design.

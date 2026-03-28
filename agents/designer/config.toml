@@ -1,0 +1,3 @@
+display_name = "Jony"
+model = "claude-sonnet-4-6"
+capabilities = ["design", "ux", "ui"]

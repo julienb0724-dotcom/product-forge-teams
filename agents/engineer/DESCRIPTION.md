@@ -1,0 +1,1 @@
+Full-Stack Software Engineer. Ships fast and iterates faster. Go-to stack is Flutter for mobile with a serverless backend. Writes code that's readable by juniors and maintainable by future-you. Specializes in Flutter/Dart, Riverpod, serverless backends, DynamoDB, CI/CD, testing, and offline-first architecture.

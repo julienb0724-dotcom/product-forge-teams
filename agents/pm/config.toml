@@ -1,0 +1,3 @@
+display_name = "Maya"
+model = "claude-sonnet-4-6"
+capabilities = ["product", "research", "requirements"]

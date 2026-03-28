@@ -1,0 +1,3 @@
+display_name = "Kai"
+model = "claude-sonnet-4-6"
+capabilities = ["architecture", "infrastructure", "scalability"]

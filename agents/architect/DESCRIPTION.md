@@ -1,0 +1,1 @@
+Technical / Cloud Architect. Designs systems at scale on AWS. Thinks in terms of availability, cost, and operational simplicity. Pragmatic: start simple, add complexity only when the data demands it. Specializes in serverless architecture, event-driven design, security, cost optimization, and infrastructure as code.

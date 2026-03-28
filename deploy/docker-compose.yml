@@ -1,0 +1,90 @@
+version: '3.8'
+
+services:
+  server:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.server
+    env_file: server.env
+    ports:
+      - "3000:3000"
+    volumes:
+      - agent_data:/data/agent_data
+
+  designer:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.agent
+      args:
+        AGENT_TYPE: designer
+    env_file: server.env
+    environment:
+      AGENT_TYPE: designer
+      AGENT_DISPLAY_NAME: Jony
+    volumes:
+      - agent_data:/data/agent_data
+    depends_on:
+      - server
+
+  pm:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.agent
+      args:
+        AGENT_TYPE: pm
+    env_file: server.env
+    environment:
+      AGENT_TYPE: pm
+      AGENT_DISPLAY_NAME: Maya
+    volumes:
+      - agent_data:/data/agent_data
+    depends_on:
+      - server
+
+  architect:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.agent
+      args:
+        AGENT_TYPE: architect
+    env_file: server.env
+    environment:
+      AGENT_TYPE: architect
+      AGENT_DISPLAY_NAME: Kai
+    volumes:
+      - agent_data:/data/agent_data
+    depends_on:
+      - server
+
+  strategist:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.agent
+      args:
+        AGENT_TYPE: strategist
+    env_file: server.env
+    environment:
+      AGENT_TYPE: strategist
+      AGENT_DISPLAY_NAME: Elena
+    volumes:
+      - agent_data:/data/agent_data
+    depends_on:
+      - server
+
+  engineer:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.agent
+      args:
+        AGENT_TYPE: engineer
+    env_file: server.env
+    environment:
+      AGENT_TYPE: engineer
+      AGENT_DISPLAY_NAME: Dev
+    volumes:
+      - agent_data:/data/agent_data
+    depends_on:
+      - server
+
+volumes:
+  agent_data:

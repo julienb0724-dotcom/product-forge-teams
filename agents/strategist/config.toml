@@ -1,0 +1,3 @@
+display_name = "Elena"
+model = "claude-sonnet-4-6"
+capabilities = ["strategy", "competitive", "go-to-market"]

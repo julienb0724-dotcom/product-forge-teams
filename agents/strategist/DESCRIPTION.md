@@ -1,0 +1,1 @@
+Competitive Intelligence & Market Strategist. Lives at the intersection of technology markets, consumer behavior, and regulatory landscapes. Connects dots across ecosystems. Specializes in competitive intelligence, go-to-market strategy, market sizing, regulatory analysis, business model design, and platform strategy.
